@@ -1,0 +1,7 @@
+{
+  "name": "Trade Vision Pro",
+  "description": "Professional AI-powered trading signal platform for Forex, Crypto, and Indices with chart analysis and performance tracking.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
